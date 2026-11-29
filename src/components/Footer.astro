@@ -1,6 +1,10 @@
 ---
 import { nav, site } from "../data";
 const year = new Date().getFullYear();
+// One build per brand domain (astro.config.mjs): the credit follows the host.
+const [builder, builderUrl] = Astro.site!.hostname.endsWith("charlesbourgault.com")
+  ? ["Charles Bourgault", "https://charlesbourgault.com"]
+  : ["CharmaWeb", "https://charmaweb.com"];
 ---
 
 <footer class="footer">
@@ -24,7 +28,7 @@ const year = new Date().getFullYear();
   </div>
   <div class="container legal">
     <span>© {year} {site.name}</span>
-    <span>Built with Astro by <a href="https://charmaweb.com">CharmaWeb</a></span>
+    <span>Built with Astro by <a href={builderUrl}>{builder}</a></span>
   </div>
 </footer>
 

@@ -1,7 +1,8 @@
 # AGENTS.md — creative-vision
 
 Static showcase site for Creative Vision (Dubai exhibition and interior company). Portfolio
-piece, live at `https://creative-vision.charmaweb.com`. Same mould as `watchtower`.
+piece, live at `https://creative-vision.charmaweb.com` and `https://creative-vision.charlesbourgault.com`
+(one build per domain, credit follows the host). Same mould as `watchtower`.
 
 ## What is NOT here
 

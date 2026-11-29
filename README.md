@@ -3,7 +3,7 @@
 Static showcase site for Creative Vision International Trading LLC, an exhibition stand,
 kiosk, interior fit-out, signage, awards and corporate gift company based in Dubai and
 serving Riyadh and the GCC. Portfolio piece, live at
-`https://creative-vision.charmaweb.com`.
+`https://creative-vision.charmaweb.com` and `https://creative-vision.charlesbourgault.com`.
 
 Fourth iteration of the project: the three earlier MERN versions (`Ate-Leslie`,
 `Ate-leslie-project`, `The-Last-Ate-Leslie-project`) carried a Node/MongoDB backend for
@@ -38,5 +38,8 @@ vp run preview
 ## Deploy
 
 Cloudflare Worker with static assets (`wrangler.jsonc`), deployed by
-`.github/workflows/deploy.yml` on every push to `main`. The workflow needs the repository
-secret `CLOUDFLARE_API_TOKEN` and the variable `CLOUDFLARE_ACCOUNT_ID`.
+`.github/workflows/deploy.yml` on every push to `main`, twice: the default build to the
+CharmaWeb account (secret `CLOUDFLARE_API_TOKEN`, variable `CLOUDFLARE_ACCOUNT_ID`), then a
+`SITE_DOMAIN=charlesbourgault.com` build to `--env charlesbourgault` (secret
+`CHARLESBOURGAULT_CLOUDFLARE_API_TOKEN`, variable `CHARLESBOURGAULT_CLOUDFLARE_ACCOUNT_ID`).
+`site` in `astro.config.mjs` drives the canonical, `robots.txt` and the footer credit.
