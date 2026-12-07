@@ -4,18 +4,18 @@
 # so add a family here before relying on it. Global filters apply first.
 skills:
   includeSkills:
-  - cf-cli
-  - cloudflare
-  - diagnosing-bugs
-  - emil-design-eng
-  - find-docs
-  - frameworks-on-cloudflare
-  - frontend-design
-  - graphify
-  - llms-txt
-  - ponytail*
-  - rapport-html
-  - web-design-guidelines
-  - web-perf
-  - workers-best-practices
-  - wrangler
+    - cf-cli
+    - cloudflare
+    - diagnosing-bugs
+    - emil-design-eng
+    - find-docs
+    - frameworks-on-cloudflare
+    - frontend-design
+    - graphify
+    - llms-txt
+    - ponytail*
+    - rapport-html
+    - web-design-guidelines
+    - web-perf
+    - workers-best-practices
+    - wrangler
