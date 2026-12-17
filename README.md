@@ -37,9 +37,8 @@ vp run preview
 
 ## Deploy
 
-Cloudflare Worker with static assets (`wrangler.jsonc`), deployed by
-`.github/workflows/deploy.yml` on every push to `main`, twice: the default build to the
-CharmaWeb account (secret `CLOUDFLARE_API_TOKEN`, variable `CLOUDFLARE_ACCOUNT_ID`), then a
-`SITE_DOMAIN=charlesbourgault.com` build to `--env charlesbourgault` (secret
-`CHARLESBOURGAULT_CLOUDFLARE_API_TOKEN`, variable `CHARLESBOURGAULT_CLOUDFLARE_ACCOUNT_ID`).
+Cloudflare Worker with static assets (`wrangler.jsonc`), deployed by Cloudflare Workers Builds
+on every push to `main`, twice: Worker `creative-vision` (CharmaWeb account, build
+`vp run gate`) and Worker `creative-vision-charlesbourgault` (cb.dweb49 account, build variable
+`SITE_DOMAIN=charlesbourgault.com`, deploy `vpx wrangler deploy --env charlesbourgault`).
 `site` in `astro.config.mjs` drives the canonical, `robots.txt` and the footer credit.
